@@ -35,7 +35,7 @@ The RP you had with Martin
 "Mmm, pretty good fresh meat you got there....I think we should give them a spin before the auction starts."
 *You now notice how exposed and naked you actually are, the canines undressing you with their gaze as the older german shepherd walks forward and lifts your chin with a paw, examining you with narrowed eyes, like a hunter looking at their prey.*
 ### Zlime
-*i look worringly at them, i try to ask "who are you, whats going on" but the ringgag is making it hard to telland they dont react to my pleads*
+*i look worringly at them, i try to ask "who are you, whats going on" but the ringgag is making it hard to tell and they dont react to my pleads*
 
 *I look to you "Martin?"*
 ### Martin
